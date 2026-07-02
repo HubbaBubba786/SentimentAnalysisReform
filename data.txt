@@ -1,0 +1,16 @@
+Dataset Description: GDELT Immigration News Corpus (2018–2024)
+
+This study uses data from the Global Database of Events, Language, and Tone (GDELT) Project, an open-access platform that monitors global news media in near real time. Specifically, the analysis is based on the GDELT 2.0 Events and Mentions datasets, which include metadata and tone information for news articles.
+
+Data Source:
+The dataset is publicly available from the GDELT Project:
+https://www.gdeltproject.org/
+
+Access Method:
+Data can be accessed via:
+
+1. GDELT 2.0 Event Database (bulk download):
+   http://data.gdeltproject.org/events/index.html
+2. GDELT DOC 2.0 API (recommended for filtered queries):
+   https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/
+
