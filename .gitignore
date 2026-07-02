@@ -1,2 +1,5 @@
 data/raw/
 data/processed/
+data/processed/gdelt_sentiment.csv
+data/raw/gdelt_raw.csv
+data/processed/gdelt_processed.csv
